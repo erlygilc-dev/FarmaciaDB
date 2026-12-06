@@ -66,7 +66,7 @@ Crea índices no agrupados (IX_) en llaves foráneas utilizadas en JOIN (ID_Cate
 
 4. Estructura de la Entrega
 
-ProyectoFinal_NombreApellido/
+ProyectoFinal_FarmaciaDB/Erly Gil/
 ├── der.png
 ├── 01_ddl.sql
 ├── 02_datos.sql
